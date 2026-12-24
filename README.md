@@ -1,6 +1,6 @@
 # Wallpaper Toggle
 
-A small Windows app, written in PowerShell, that switches your desktop between a single picture and a slideshow. Use a global hotkey (**Ctrl + Alt + W** by default), the tray icon or the **Toggle now** button.
+A small Windows app, written in PowerShell, that switches your desktop between a single picture and a slideshow. Use a global hotkey (Ctrl + Alt + W by default, easily changed in the settings window), the tray icon or the Toggle now button.
 
 ## Requirements
 
@@ -63,3 +63,17 @@ The tray icon is the generic Windows application icon. It may be hidden under th
 1. Untick **Run when Windows starts**.
 2. Choose **Exit** from the tray menu.
 3. Delete the script and the settings folder, `%APPDATA%\WallpaperToggle`.
+
+## Development Note
+
+AI-assisted development. The code was reviewed and tested by the author.
+
+---
+
+<p align="center">
+  <a href="https://github.com/arrianmunsod">
+    <strong>← BACK TO ARRIAN'S GITHUB PROFILE</strong>
+  </a>
+  <br>
+  <sub>Explore more projects, scripts, and technical documentation.</sub>
+</p>
